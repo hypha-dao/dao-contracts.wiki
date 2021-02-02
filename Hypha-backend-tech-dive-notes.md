@@ -74,6 +74,8 @@ curl -X GET "https://api.telos.kitchen/v1/chain/get_table_rows" -d '{
 # DHO
 - Multi-tenant DHO design and implementation
 - Voting methods, elections (building on Julio’s work)
+- Migrate HVOICE token to ```token.hypha``` contract as non-transferable token
+- Implement HVOICE token decay
 - Multisig contract deployments - integrate with Github CI/CD actions
 
 # People and Profiles
