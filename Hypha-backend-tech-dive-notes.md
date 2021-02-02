@@ -7,10 +7,6 @@ Here are some items on the tactical road map:
 # Overviews
 - https://jamboard.google.com/d/1m_PjO3RLDhOnFs0aWR-WMSrj3XwjqV2-cQp7urTyDw0/viewer?f=0
  
-# Hypha Economy
-![image](https://user-images.githubusercontent.com/32852271/106641064-cadbe900-6554-11eb-9404-a29b2f7d3b09.png)
-
-
 # Repositories
 ![image](https://user-images.githubusercontent.com/32852271/106640758-6e78c980-6554-11eb-9da0-1eade549018a.png)
  
