@@ -8,8 +8,7 @@ Here are some items on the tactical road map:
 - https://jamboard.google.com/d/1m_PjO3RLDhOnFs0aWR-WMSrj3XwjqV2-cQp7urTyDw0/viewer?f=0
  
 # Repositories
-![image](https://user-images.githubusercontent.com/32852271/106640758-6e78c980-6554-11eb-9da0-1eade549018a.png)
- 
+![image](https://user-images.githubusercontent.com/32852271/106651908-c7e7f500-6562-11eb-8a90-03231d04f65f.png) 
 
 # Accounting
 - Get a month’s worth of transactions categorized/configured by Sienara and run them through the accounting contracts as a real world test 
