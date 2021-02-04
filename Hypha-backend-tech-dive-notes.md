@@ -76,6 +76,7 @@ curl -X GET "https://api.telos.kitchen/v1/chain/get_table_rows" -d '{
 - Voting methods, elections (building on Julio’s work)
 - Migrate HVOICE token to ```token.hypha``` contract as non-transferable token
 - Implement HVOICE token decay
+  - Model: https://docs.google.com/spreadsheets/d/1uBP5g1u927NnURC1KmRZq6LScrVDMCPNpK5q6fT6DGA/edit#gid=1319860131
 - Multisig contract deployments - integrate with Github CI/CD actions
 
 # People and Profiles
