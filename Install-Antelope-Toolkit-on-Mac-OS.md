@@ -36,3 +36,6 @@ apt-get update
 apt-get install ninja-build
 
 3. - run ninja by typing 'ninja'
+
+### Wasm opt to reduce the binary size
+
