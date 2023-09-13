@@ -26,7 +26,7 @@ This installs the docker image and proves dune is installed with the version out
 
 ### Parallel make
 
-run make -j10 to run on 10 cores.
+run `make -j10` to run on 10 cores.
 
 ### Make with Ninja
 1. - configure cmake and ninja
