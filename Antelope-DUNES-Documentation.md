@@ -24,6 +24,10 @@ This installs the docker image and proves dune is installed with the version out
 7. - In Docker, inspect the file system on the dune container - Click through /host/Users/your_user/... path to your build directory - if you get security warnings and errors, go to back to system settings and make sure full disk access is enabled.
 8. - Run build - dune -- (command) runs commands direct on the dune container, or open a terminal window on Docker Desktop on the container, type 'bash', then do the builds directly from there.
 
+### Parallel make
+
+run make -j10 to run on 10 cores.
+
 ### Make with Ninja
 1. - configure cmake and ninja
 cmake -S . -B ./build -G Ninja
