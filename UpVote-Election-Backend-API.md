@@ -6,6 +6,10 @@ A DAO can have an upvote election, which can be in one of 3 states - upcoming, o
 
 All elections (historic) can be found with the edge "election"
 
+When there is an upcoming election, members can sign up for it by signing up for the "Delegate" badge. 
+
+All members with delegate badge participate in the start round of the upcoming election.
+
 ## Election Model
 
 An election has rounds - start round, current round
