@@ -10,6 +10,8 @@ When there is an upcoming election, members can sign up for it by signing up for
 
 All members with delegate badge participate in the start round of the upcoming election.
 
+Winners are given either chief delegate badges (1 - 10) or a head delegate badge (1)
+
 ## Election Model
 
 An election has rounds - start round, current round
@@ -18,6 +20,7 @@ And these fields
 - seed
 - start date
 - end date
+- duration - how long until the next election, e.g. 13 weeks
 - status (finished or not)
 
 ## Election Round
@@ -37,3 +40,10 @@ Members vote for a winner
 
 - winner
 
+## Last round
+
+In the last round, defined by there being 11 or fewer members, the system randomly chooses a head delegate. 
+
+Then assigns chief delegate badges to all chief delegate members, and head delegate badge to the head delegate. 
+
+These badges expire in the duration of the election, meaning, if the election has a 13 week duration these badges will expire in 13 weeks. 
