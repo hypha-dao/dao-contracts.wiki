@@ -35,6 +35,21 @@ Winners of each group advance to the next
 ## Election Group
 
 Election group has between 4 and 6 members
+And between 0 and 6 votes.
+
+Members vote for a winner
+
+Winner is updated dynamically as votes are added.
+
+winner == -1 - no winner
+
+- winner
+
+## Vote
+
+A vote stores 
+- voter_id
+- voted_id
 
 Members vote for a winner
 
