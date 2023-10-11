@@ -51,9 +51,6 @@ A vote stores
 - voter_id
 - voted_id
 
-Members vote for a winner
-
-- winner
 
 ## Last round
 
