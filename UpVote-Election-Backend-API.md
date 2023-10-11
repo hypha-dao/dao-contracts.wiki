@@ -50,16 +50,5 @@ These badges expire in the duration of the election, meaning, if the election ha
 
 ## Diagrams
 
-### An Upvote Election
-
-![image](https://github.com/hypha-dao/dao-contracts/assets/65412/085cc158-87c3-486e-9f5f-7fc4729ddd9a)
-
-
-### Edges for querying
-
-![image](https://github.com/hypha-dao/dao-contracts/assets/65412/879763f3-62cf-4ddd-ac65-4495a1a86c0b)
-
-### Badges
-
-![image](https://github.com/hypha-dao/dao-contracts/assets/65412/4a5f31ed-074d-480b-9e63-498c33ef7d29)
+![Upvote Hypha](https://github.com/hypha-dao/dao-contracts/assets/65412/404bd7b9-e4ae-4aa9-a210-efc832413894)
 
